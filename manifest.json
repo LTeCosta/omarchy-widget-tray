@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.ltecosta.widget-tray",
+  "name": "Widget tray",
+  "version": "1.0.0",
+  "author": "Lucas Costa",
+  "description": "A tray drawer for bar widgets alone, hidden behind a chevron until hovered.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Tray.qml"
+  },
+  "barWidget": {
+    "displayName": "Widget tray",
+    "description": "A tray drawer for bar widgets alone, hidden behind a chevron until hovered.",
+    "category": "Status",
+    "allowMultiple": false,
+    "defaultSection": "centerBegin",
+    "schema": [
+      {
+        "key": "showWhileActive",
+        "type": "boolean",
+        "label": "Show while active",
+        "defaultValue": true,
+        "description": "Keep the drawer open while a widget in it reports itself active, such as a recorder that is recording."
+      }
+    ]
+  },
+  "license": "MIT"
+}
